@@ -1,0 +1,14 @@
+{
+  "name": "exp11-auth-jwt",
+  "version": "1.0.0",
+  "description": "Experiment 11 - Express authentication, JWT signing, and protected routes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.0.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "license": "ISC"
+}
