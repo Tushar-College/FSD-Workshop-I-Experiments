@@ -1,0 +1,13 @@
+{
+  "name": "exp12-capstone-api",
+  "version": "1.0.0",
+  "description": "Experiment 12 - Capstone Express service with healthcheck, docs, and CRUD",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.0.0"
+  },
+  "license": "ISC"
+}
