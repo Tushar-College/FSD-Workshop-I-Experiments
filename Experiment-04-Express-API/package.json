@@ -1,0 +1,13 @@
+{
+  "name": "exp04-express-api",
+  "version": "1.0.0",
+  "description": "Experiment 4 - Express.js REST API with custom logger middleware",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.0.0"
+  },
+  "license": "ISC"
+}
