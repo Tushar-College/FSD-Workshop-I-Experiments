@@ -1,0 +1,13 @@
+{
+  "name": "exp08-rest-persistence",
+  "version": "1.0.0",
+  "description": "Experiment 8 - Modular Express Router with JSON file persistence",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.0.0"
+  },
+  "license": "ISC"
+}
