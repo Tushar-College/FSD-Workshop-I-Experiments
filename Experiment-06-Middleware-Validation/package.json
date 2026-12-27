@@ -1,0 +1,13 @@
+{
+  "name": "exp06-middleware-validation",
+  "version": "1.0.0",
+  "description": "Experiment 6 - Express custom middleware, input validation, and centralized error handling",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.0.0"
+  },
+  "license": "ISC"
+}
