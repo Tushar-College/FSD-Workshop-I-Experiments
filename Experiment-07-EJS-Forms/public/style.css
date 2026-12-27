@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 640px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+input, button {
+  padding: 8px 12px;
+}
+
+.notice {
+  padding: 10px;
+  background: #eef6ee;
+  border: 1px solid #8bc38b;
+  margin-bottom: 16px;
+}

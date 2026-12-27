@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Experiment 07 - EJS & Forms</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <h1>FSD Workshop-I (25VA351) - Lab Feedback</h1>
+  <p>Student: <strong><%= student %></strong> (<%= rollNo %>)</p>
+
+  <% if (submitted) { %>
+    <div class="notice">
+      Recorded feedback from <strong><%= submitted.name %></strong>: "<%= submitted.topic %>"
+    </div>
+  <% } %>
+
+  <form action="/submit" method="POST">
+    <input type="text" name="name" placeholder="Your name" value="<%= student %>" required />
+    <input type="text" name="topic" placeholder="Experiment topic (e.g. EJS & Middleware)" required />
+    <button type="submit">Submit</button>
+  </form>
+
+  <h2>Recent Entries</h2>
+  <ul>
+    <% entries.forEach((entry) => { %>
+      <li><strong><%= entry.name %></strong>: <%= entry.topic %></li>
+    <% }) %>
+  </ul>
+</body>
+</html>

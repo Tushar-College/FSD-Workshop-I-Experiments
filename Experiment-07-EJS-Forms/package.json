@@ -1,0 +1,14 @@
+{
+  "name": "exp07-ejs-forms",
+  "version": "1.0.0",
+  "description": "Experiment 7 - Express static files, EJS templates, and POST form handling",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.0.0"
+  },
+  "license": "ISC"
+}
